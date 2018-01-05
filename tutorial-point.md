@@ -1,0 +1,1 @@
+in this tutorial is a hub of all technical things which are mandatory for every technical professional 
